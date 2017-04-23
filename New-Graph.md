@@ -1,7 +1,13 @@
+---
+external help file: PSGraph.dll-Help.xml
+online version: 
+schema: 2.0.0
+---
+
 # New-Graph
 
 ## SYNOPSIS
-Command creates an instance of a graph object.
+Command creates an instance onf a graph object.
 
 ## SYNTAX
 
